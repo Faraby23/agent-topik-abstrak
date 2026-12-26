@@ -42,14 +42,6 @@ streamlit run app.py
 - Pada data sekecil ini IndoBERT setara dengan metode kata kunci, belum lebih baik.
 - Deteksi "di luar topik" memakai daftar istilah dan ambang kemiripan. Pada 20 abstrak contoh, 9 dari 10 abstrak luar topik tertandai dan 2 dari 10 abstrak dalam topik ikut tertandai.
 
-## Pernyataan penggunaan GenAI
-
-| Bagian | Dibantu GenAI? | Alat |
-|---|---|---|
-| Ide, tema, dan dataset | Sebagian (lihat notebook UTS) | Claude |
-| Kode aplikasi, agent, dan pelatihan | Ya, sebagian besar | Claude |
-| Pelatihan model, pengujian, dan deploy | Dijalankan sendiri oleh mahasiswa | - |
-
 ## Pustaka
 
 - Wilie, B., dkk. (2020). *IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding.* AACL-IJCNLP.
