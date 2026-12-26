@@ -1,0 +1,7 @@
+streamlit>=1.40
+onnxruntime
+tokenizers>=0.20,<1
+scikit-learn
+pandas
+numpy
+Sastrawi
